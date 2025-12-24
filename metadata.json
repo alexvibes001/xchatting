@@ -1,0 +1,8 @@
+{
+  "name": "X-Chat - Instant Messaging",
+  "description": "A high-performance, minimal real-time chat application with a sleek teal aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
